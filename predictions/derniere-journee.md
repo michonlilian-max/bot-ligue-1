@@ -1,8 +1,8 @@
 # Pronostics Ligue 1 — journée 15
 
-_Généré le 2026-12-31 13:36 UTC (modèle de base)._
+_Généré le 2027-01-01 14:04 UTC (modèle de base)._
 
-_Statistiques avancées (forme, confrontations directes) indisponibles pour cette exécution — Erreur API-Football sur https://v3.football.api-sports.io/teams: {'plan': 'Free plans do not have access to this season, try from 2022 to 2024.'}. Le pronostic repose sur le modèle de base (buts marqués/encaissés)._
+_Statistiques avancées (forme, confrontations directes) indisponibles pour cette exécution — Erreur API-Football sur https://v3.football.api-sports.io/teams: {'plan': 'Free plans do not have access to this season, try from 2023 to 2025.'}. Le pronostic repose sur le modèle de base (buts marqués/encaissés)._
 
 | Domicile            | Extérieur              | 1   | N   | 2   | Pronostic   | Score probable   |
 |---------------------|------------------------|-----|-----|-----|-------------|------------------|
